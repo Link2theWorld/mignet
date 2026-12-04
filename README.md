@@ -143,3 +143,9 @@ $$C_{\text{out}} = \alpha \cdot C_{\text{seal}} + (1 - \alpha) \cdot C_{\text{bg
 To provide realistic visual translucency within Word's actual rendering architecture without falsely claiming `Multiply` blending:
 1. `SealImageProcessor` normalizes the seal ink peak opacity into the **80%–85% band** ($\alpha \approx 0.827$) and introduces microscopic paper-fiber ink gaps ($\alpha \in [0.60, 0.84]$) on each impression.
 2. Over white paper ($C_{\text{bg}} = 255$), the composited color is a vibrant vermilion-crimson; over black text ($C_{\text{bg}} = 0$), the underlying black text remains legible through the $15\%\text{--}25\%$ transmittance window and micro-gaps as a dark maroon-black contrast modulation, while keeping the Word document text 100% live and editable underneath.
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/mignet/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/mignet/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
